@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mentoría Académica</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="overlay">
+      <h1>Mentoría Académica</h1>
+      <p>Refuerza tus conocimientos con apoyo personalizado</p>
+      <a href="#formulario" class="btn">Solicita tu mentoría</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="info">
+      <h2>¿Cómo funciona?</h2>
+      <p>
+        Con nuestro programa de mentoría, cada estudiante recibe acompañamiento 
+        personalizado por parte de un profesor especializado en el área que necesita 
+        reforzamiento. El objetivo es que mejores tu rendimiento académico y ganes confianza.
+      </p>
+      <div class="cards">
+        <div class="card">
+          <h3>✔ Personalizado</h3>
+          <p>El profesor adapta las sesiones a tus necesidades.</p>
+        </div>
+        <div class="card">
+          <h3>✔ Flexible</h3>
+          <p>Horarios adaptados a tu disponibilidad.</p>
+        </div>
+        <div class="card">
+          <h3>✔ Efectivo</h3>
+          <p>Enfocado en los temas donde más lo necesitas.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="formulario" class="formulario">
+      <h2>Solicita tu mentoría</h2>
+      <form id="mentoriaForm">
+        <label for="nombre">Nombre del alumno:</label>
+        <input type="text" id="nombre" placeholder="Ej: Ana Pérez" required>
+
+        <label for="materia">Materia a reforzar:</label>
+        <select id="materia" required>
+          <option value="">-- Selecciona --</option>
+          <option value="Matemáticas">Matemáticas</option>
+          <option value="Comunicación">Comunicación</option>
+          <option value="Ciencias">Ciencias</option>
+          <option value="Inglés">Inglés</option>
+        </select>
+
+        <label for="mensaje">Describe tu dificultad:</label>
+        <textarea id="mensaje" rows="4" placeholder="Ej: Me cuesta resolver problemas de álgebra..." required></textarea>
+
+        <button type="submit">Enviar solicitud</button>
+      </form>
+      <p id="respuesta"></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Programa de Mentoría Académica | Todos los derechos reservados</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
